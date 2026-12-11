@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mach Support</title>
+<link rel="stylesheet" href="/mach/style.css">
+<main>
+<h1>Mach Support</h1>
+<p>Mach is an offline GPS speedometer.</p>
+<h2>Getting a reading</h2>
+<p>Allow location while using the app, then tap Start. GPS reception is strongest with a clear view of the sky. Speed readings can be delayed or weak indoors, in tunnels, and near tall buildings.</p>
+<h2>Managing your sessions</h2>
+<p>Open Results to view past sessions. Open a session to delete it, or use Delete All Sessions to clear your saved history.</p>
+<h2>Contact</h2>
+<p>For questions or bug reports, include your device model, operating system version, and the Mach version shown in Settings. Please omit personal location details.</p>
+<p>To report a problem with a recorded session, open it in Results and choose Report a Problem. Mach prepares an email with that session’s recording and version details, and nothing is sent unless you send it.</p>
+<button type="button" id="reveal" hidden>Show support email</button>
+<noscript><p>Enable JavaScript to reveal the support email address.</p></noscript>
+<p><a href="/mach/privacy/">Privacy Policy</a></p>
+</main>
+<script>
+const reveal = document.querySelector('#reveal');
+reveal.hidden = false;
+reveal.addEventListener('click', () => {
+  const address = ['oi.haznim', 'yticolev'].join('@').split('').reverse().join('');
+  const link = document.createElement('a');
+  link.href = 'mailto:' + address;
+  link.textContent = address;
+  reveal.replaceWith(link);
+  link.focus();
+});
+</script>
+</html>
