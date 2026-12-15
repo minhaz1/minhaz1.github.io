@@ -1,0 +1,15 @@
+:root { color-scheme: light dark; font: 1.0625rem/1.6 system-ui,sans-serif; --accent: #4246c4; --line: #dddfe8; color: #252735; background: #fafbff }
+@media (prefers-color-scheme: dark) { :root { --accent: #acb7ff; --line: #383a47; color: #efeff6; background: #191a22 } }
+body { max-width: 41rem; margin: auto; padding: 1rem clamp(1rem,5vw,3rem) 2.5rem }
+header,nav { display: flex; align-items: center; gap: .55rem }
+header { border-bottom: 1px solid var(--line); padding-bottom: .9rem; font-size: 1.3rem; font-weight: 700 }
+nav { margin-left: auto; font-size: .86rem; font-weight: 500; gap: 1.1rem }
+h1,h2 { line-height: 1.15; letter-spacing: -.035em }
+h1 { font-size: clamp(2rem,6vw,2.75rem); margin: 2.4rem 0 1rem }
+h2 { font-size: 1.3rem; margin: 1.9rem 0 .6rem }
+p { margin: .6rem 0 1rem; overflow-wrap: anywhere }
+a { color: var(--accent); text-underline-offset: .2em }
+a:hover { text-decoration-thickness: .13em }
+[aria-current] { text-decoration: none; color: inherit; font-weight: 650 }
+footer { border-top: 1px solid var(--line); margin-top: 2.3rem; padding-top: 1.2rem; font-size: .88rem }
+@media(max-width: 430px) { nav { gap: .55rem; font-size: .78rem } header { font-size: 1rem; gap: .25rem } header img { width: 36px; height: 36px } }
